@@ -1,3 +1,4 @@
+import { FloatingChatbot } from './components/FloatingChatbot'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { TrustBar } from './components/TrustBar'
@@ -28,6 +29,7 @@ export default function App() {
       <DashboardPreview />
       <FinalCTA />
       <Footer />
+      <FloatingChatbot />
     </div>
   )
 }
